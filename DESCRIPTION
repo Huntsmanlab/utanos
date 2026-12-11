@@ -1,6 +1,6 @@
 Package: utanos
 Title: Utilities for The Analysis of Shallow WGS in R
-Version: 0.1.0.9000
+Version: 0.1.1
 Authors@R: c(
     person(given = "Maxwell", 
            family = "Douglas", 
@@ -78,6 +78,9 @@ Imports:
     tidyr,
     viridis,
     YAPSA
+Remotes:
+    hrbrmstr/ggalt,
+    stephenturner/annotables
 Depends: 
     R (>= 2.10)
 LazyData: true
